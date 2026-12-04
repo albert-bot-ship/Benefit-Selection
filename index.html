@@ -46,7 +46,6 @@
     <div>資料來源（資料整理日：2026/10/27）</div>
     <ul>
       <li><a href="https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list" target="_blank" rel="noopener">國泰世華 CUBE卡權益方案（官網）</a>：各方案通路、使用提醒、注意事項</li>
-      <li><a href="https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html" target="_blank" rel="noopener">國泰世華《秋日遊》活動網頁（官網）</a></li>
     </ul>
     <div>回饋係以刷卡簽單上之特約商店名稱認定，請依刷卡簽單或CUBE App消費資訊中查看為準，非以發票上列示之商家名稱為依據。（官網使用提醒）</div>
   </footer>
@@ -94,25 +93,6 @@ const L = "L"; // 依等級：L1 2%、L2 3%、L3 3.3%
 const LEVEL_RATES = [2, 3, 3.3];
 
 const PLANS = [
-{ id:"autumn", name:"秋日遊", color:"#ff8a3d", start:"2026-10-01", end:"2026-11-30", sum:"3%~8%",
-  notes:["自2024年2月1日起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。"],
-  groups:[
-  {t:"日本必逛＋遊日必備之指定消費", cat:"overseas", r:3.5, items:["日本實體消費",{n:"愛電王實體門市",a:"edion",cp:"edion"},{n:"大丸百貨福岡天神店",a:"daimaru 大丸",cp:"daimaru"},{n:"MITSUI OUTLET PARK實體商場",a:"三井",cp:"mitsui"},{n:"台場DiverCity Tokyo Plaza",a:"三井",cp:"mitsui"},{n:"BicCamera集團實體門市",a:"bic camera 必酷"},{n:"Apple錢包指定交通卡(Suica 、PASMO、ICOCA)",a:"西瓜卡 suica pasmo icoca",cp:"suica"},{n:"GO Taxi App(預約叫車平台)",a:"計程車 taxi"}]},
-  {t:"日本四大機場指定免稅店", cat:"overseas", r:4, items:["成田機場指定免稅店 (Fa-So-La DUTY FREE、JAPAN DUTY FREE、JAL DUTYFREE)","關西機場指定免稅店 (KIX DUTY FREE、TRK ARRIVAL Duty Free Shop、關西旅日記)","新千歲機場指定免稅店(New Chitose Airport Duty Free Shop)","福岡機場免稅店 (FUKUOKA AIRPORT DUTYFREE SHOP)"]},
-  {t:"日本IP專賣店 / 人氣愛店 / 餐廳預約平台", cat:"overseas", r:5, note:["1.上述商店限定地點為日本之實體門市，不包含百貨及商場門市、店中櫃、非常態之期間限定快閃店、禮品卡購買或儲值、第三方支付平台及及線上購物消費及線上預訂商品現場取貨等經本行公告排除之項目。", "2.餐廳預約平台回饋僅適用訂位餐廳並於平台實際付款之交易(如平台系統使用費、訂位相關線上預付扣等)；餐費是否需預付及實際支付方式依各餐廳及平台規定。回饋不包含僅完成依訂位未付款、現場支付餐費、取消訂位退餐廳、自行收款及所有餐廳預訂平台完成交易之及其他非指定金額。", "3.優惠通路請依刷卡簽單或 CUBE App 消費資訊中所示商家資訊為準，非以餐廳名稱含依據。"], items:[{n:"寶可夢中心 5家指定門市",a:"pokemon"},{n:"SANRIO 三麗鷗 14家指定門市",a:"sanrio 凱蒂貓"},"KIDDY LAND 6家指定門市",{n:"UNIQLO實體門市",a:"uniqlo 優衣庫"},"Alpen GROUP實體門市","ABC-MART實體門市","Loft實體門市","3COINS 15家指定門市",{n:"Tabelog",a:"食べログ"},"TableCheck","OMAKASE"]},
-  {t:"海外旅遊規劃 ( 機票、訂房、行程)", cat:"travel", r:5, items:["Klook 指定日本商品",{n:"Hotels.com 專屬網頁訂房"},{n:"Expedia 專屬網頁訂房"}]},
-  {t:"海外旅遊規劃 ( 機票、訂房、行程)", cat:"travel", r:3.5, items:[{n:"國泰航空",a:"cathay pacific"},{n:"台灣虎航",a:"tigerair"},"Agoda","KKday",{n:"ezTravel易遊網",a:"易遊網"},"可樂旅遊","東南旅遊","Club Med"]},
-  {t:"海外旅遊規劃 ( 機票、訂房、行程)", cat:"travel", r:3, note:["1.當您訂購旅遊商品(如國內外訂房、旅行社預訂飯店及行程)時，若採先訂後付或到店付款等支付方式，飯店可能會進行信用卡預授權，此時飯店還不會進行實際信用卡扣款交易，請務必留意需於飯店實際扣款當日切換為「秋日遊」權益方案，若實際扣款當日未切換為「秋日遊」權益，將導致該筆消費不適用「秋日遊」回饋方案，恕無法再以任何形式要求追溯或提供該筆刷卡金額之小樹點(信用卡)回饋。", "2.訂房平台若選擇到店付款，可能會以「飯店、住宿」認列進行信用卡扣款交易，消費會不適用「秋日遊」權益。消費回饋依據特約商店與收單機構登入之特約商店名稱判斷，優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。", "3.國泰航空、台灣虎航回饋僅包含「臨櫃、官網、App購票」，不包含「機上免稅商品」、「機場商店」、「貴賓室」、「哩程數」、「套裝行程」、「以哩程數全數或部份兌換機票之附加費用(包含但不限於升等/行李/稅/費用或其他)」等非購買機票之消費。"], items:["Trip.com","Klook"]},
-  {t:"國內日系質感飯店", cat:"travel", r:5, note:["1.限交易地點為臺灣之上述指定飯店消費，不包含同品牌於其他國家或地區之飯店、餐廳或其他通路消費。", "2.透過訂房平台、旅行社或其他第三方通路完成付款之交易，若非以活動指定飯店名稱請款，恕不適用本活動回饋。", "3.住宿請依飯店實際訂房情況為準，恕不保證訂房。如採先訂後付款、到店付款或其他非訂房即可完成扣款之付款方式，回饋資格以實際信用卡交易授權日為準，持卡人須於實際授權當日切換為「秋日遊」權益方案。", "4.消費依據特約商店與收單機構登錄之特約商店名稱判斷。優惠通路依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以飯店訂房名稱、發票或收據上列示之商家名稱為依據。"], items:["JR東日本大飯店 台北","礁溪寒沐酒店(住宿)","索拉利亞西鐵飯店台北西門","台北大倉久和大飯店","日勝生加賀屋國際溫泉飯店"]},
-  {t:"國內日系購物名店", cat:"life", r:8, items:["HANDS 台隆手創館 南港Lalaport店"]},
-  {t:"國內日系購物名店", cat:"life", r:5, items:["明曜百貨",{n:"台灣DON DON DONKI 唐吉訶德",a:"唐吉訶德 donki"},"Xpark水生公園","UNITED ARROWS LTD.官方購物網站"]},
-  {t:"國內日系購物名店", cat:"dept", r:3.5, items:[{n:"遠東SOGO (含Garden City大巨蛋)",a:"sogo 崇光"},"日藥本舖指定門市"]},
-  {t:"國內日系購物名店", cat:"life", r:3, note:["1.上述通路消費之交易地點僅限台灣，不包含其他海外地區的品牌/通路消費，且部份品牌回饋不適用設立於百貨、飯店、車站及商場內等門市。", "2.國內百貨回饋資格係以刷卡簽單上之特店名稱認定，不包含店中櫃，如：無印良品｜UNIQLO｜GU｜Gap｜H&M｜ZARA｜lululemon...等。請依刷卡簽單或CUBE App消費資訊中查看，非以發票上列示之商家名稱為依據。", "例如：SOGO內之全家便利超商為百貨公司店中櫃，簽單上之特店名稱為：Family Mart，故不符合【秋日遊】指定消費回饋。", "3.UNIQLO網路商店、GU台灣網路商店、UNITED ARROWS LTD.官方購物網站：回饋加碼僅適用品牌台灣官方網路商店並使用CUBE信用卡輸入卡號刷卡交易。"], items:[{n:"UNIQLO網路商店/直營店",a:"uniqlo 優衣庫"},"GU台灣網路商店",{n:"MITSUI OUTLET PARK(林口、台中港、台南)",a:"三井 outlet"},{n:"Mitsui Shopping Park LaLaport(南港、台中)",a:"lalaport 三井"}]},
-  {t:"國內日系美食饗宴", cat:"dining", r:8, items:["橘色涮涮屋 (一館|二館|台中館)","Extension 1 by橘色","雞湯桑指定門市","朝炭 (含官網訂位)","初魚鮨 (限官網訂位與指定門市)","初魚 鉄板料亭 (限官網訂位與指定門市)","作 天麩羅．割烹 (限官網訂位)","濟安鮨日本料理","侍燒肉","梵燒肉","元一天婦羅","鳥苑","燒鳥すみか","山崎","成蔵"]},
-  {t:"國內日系美食饗宴", cat:"dining", r:5, items:["爭鮮迴轉壽司","爭鮮PLUS","錢都日式涮涮鍋",{n:"客美多咖啡",a:"komeda"},{n:"すき家 SUKIYA",a:"sukiya 食其家"},{n:"必勝客",a:"pizza hut"}]},
-  {t:"國內日系美食饗宴", cat:"dining", r:3.5, note:["1.僅限地點為台灣之指定餐飲消費，不包含其他海外地區之品牌/通路消費。", "2.回饋不適用設置於百貨、商場（含車站商場、美食街、國道服務區美食街）等實體門市。", "3.透過inline訂位或外帶之刷卡消費(含訂金/餐費等)不適用本活動回饋，且於inline上付款的費用不可至現場退換刷。"], items:[{n:"摩斯漢堡(APP+實體店)",a:"mos"},{n:"台灣壽司郎",a:"sushiro 壽司郎"}]}
-  ]},
-
 { id:"digital", name:"玩數位", color:"#3fa9f5", start:"2026-01-01", end:"2026-12-31", rate:L, sum:"2%／3%／3.3%",
   notes:["自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。"],
   groups:[
@@ -192,7 +172,7 @@ const PLANS = [
   ]},
 
 { id:"kids", name:"童樂匯", color:"#7ed6df", start:"2026-07-01", end:"2026-12-31", sum:"1% / 5% / 10%", req:"kids",
-  notes:["自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。", "立即解鎖最高10%回饋，再享每月5次臺幣跨轉免手續費優惠！", "解鎖期間：2026/7/1 - 11/20，每月20日(含)前客戶須符合以下2項條件，次月1日起可切換至童樂匯。．條件一：客戶與其未成年子女須持有本行帳戶。． 條件二：客戶須持有有效CUBE信用卡正卡。", "1.活動適用未成年子女年齡僅限2008/6/1以後出生。", "2.客戶須登記為未成年開戶時所須之法定代理人/監護人。", "3.客戶及其未成年子女須為本行有效存戶(不得為警示帳戶、受裁處告誡等)。", "4.跨轉優惠使用限制：(1) 限於國泰世華CUBE網銀或CUBE App執行臺幣跨行轉帳交易使用，其他通路恕無法適用。(2) 每月跨轉優惠次數僅限當月6日至次月5日期間使用，該期間未使用之優惠次數，恕無法遞延至次月使用或轉讓。"],
+  notes:["自2024/2/1起於特約商店分期付款消費（含提前結清），僅適用原一般消費0.3%回饋。", "立即解鎖最高10%回饋，再享每月5次臺幣跨轉免手續費優惠！", "1.活動適用未成年子女年齡僅限2008/6/1以後出生。", "2.客戶須登記為未成年開戶時所須之法定代理人/監護人。", "3.客戶及其未成年子女須為本行有效存戶(不得為警示帳戶、受裁處告誡等)。", "4.跨轉優惠使用限制：(1) 限於國泰世華CUBE網銀或CUBE App執行臺幣跨行轉帳交易使用，其他通路恕無法適用。(2) 每月跨轉優惠次數僅限當月6日至次月5日期間使用，該期間未使用之優惠次數，恕無法遞延至次月使用或轉讓。"],
   groups:[
   {t:"保費", cat:"fee", r:1, note:["1. 參加保費0利率分期之交易，不列入本活動回饋之計算範圍。", "2. 透過第三方支付(如街口支付、Line Pay、Pi錢包、歐付寶)繳保費不適用本活動。", "3. 若扣繳國泰人壽保費時超過可用額度，本行可依持卡人之信用及往來狀況同意臨時調高額度，恕不另行通知。", "4. 本活動保費回饋不包含國泰人壽躉繳保費、國泰人壽投資型及利率變動型年金保費、國泰人壽團體保險自費件，及國泰人壽2021年6月底前購買之傳統型商品保單所衍生之續期保費。"], items:["國內各大壽險公司保費","國內各大產險公司保費"]},
   {t:"指定私校學費", cat:"fee", r:1, note:["1. 本活動僅適用於透過i繳費平台繳學費，恕不適用於其他管道刷卡繳交者。", "2.台北歐洲學校繳納學費須先透過學校家長專屬入口（TES AOS）操作，並依網站指引跳轉至 i 繳費專屬平台完成繳費。"], items:["台北美國學校","台北歐洲學校","台北市私立道明外僑學校","馬禮遜學校","康乃薾美國學校","台北私立立人國際國小","康橋國際學校","華盛頓小學","復興實驗高中","維多利亞雙語中小學","高雄美國學校"]},
@@ -209,40 +189,10 @@ const GLOBAL_NOTES = ["CUBE卡權益如未敘明則適用期間為：2026/1/1~20
 
 /* 官網注意事項：以內容開頭比對，不依賴順序（官網增刪條文時條次自動更新） */
 const NOTE_KEY={change:"方案每正卡人每日限變更一次", effective:"方案設定自當日零時起", points:"小樹點(信用卡)點數價值為1點",
-  channel:"各權益方案之「指定消費」或「優惠券」消費", base:"各權益方案之「指定消費」回饋皆已包含", coupon:"CUBE App領取優惠券活動"};
+  channel:"各權益方案之「指定消費」或「優惠券」消費", base:"各權益方案之「指定消費」回饋皆已包含"};
 function noteIdx(k){ return GLOBAL_NOTES.findIndex(n=>n.startsWith(NOTE_KEY[k])); }
 function noteNo(k){ const i=noteIdx(k); return i<0?"?":i+1; }
 function noteText(k){ const i=noteIdx(k); return i<0?"":GLOBAL_NOTES.at(i); }
-
-/* CUBE App 領券（官網「旅日優惠口袋」原文） */
-const COUPON_URL="https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/travel/202501/JP_DiscountPocket";
-const COUPONS={
-  edion:{t:"日本愛電王",
-    get rate(){ return today()<=pd("2026-11-30") ? "10.2%" : "10%"; },
-    get d(){ return today()<=pd("2026-11-30")
-      ? "[秋日遊限定] CUBE App領券消費享最高10.2%小樹點(信用卡)回饋"
-      : "最高10%小樹點(信用卡)回饋 = 切換【趣旅行】權益方案享最高3.3%小樹點(信用卡)回饋 + 領取「日本愛電王加碼6.7%」 優惠券加碼6.7%小樹點(信用卡)回饋。"; },
-    period:"2026/10/1~ 2026/12/31",start:"2026-10-01",end:"2026-12-31",
-    src:"CUBE App 活動說明",
-    notes:["本活動限CUBE信用卡持卡人於活動期間登入本行CUBE App完成領取指定優惠券，並於領取日後(含當日)刷CUBE信用卡於指定通路消費方符合回饋計算，消費日需於2026/12/31(含)前且入賬日需於2027/1/15(含)前。 優惠券活動正附卡消費合併計算，每正卡戶回饋上限400點。",
-      "最高10%小樹點(信用卡)回饋 = 切換【趣旅行】權益方案享最高3.3%小樹點(信用卡)回饋 + 領取「日本愛電王加碼6.7%」 優惠券加碼6.7%小樹點(信用卡)回饋。（*本活動敘明之權益方案回饋率係以 Level 3 權益等級計算。）",
-      "*【10–11月期間限定】最高10.2%小樹點(信用卡)回饋 = 2026/11/30 前切換【秋日遊】權益方案享最高3.5%小樹點(信用卡)回饋 + 領取「日本愛電王實體門市加碼6.7%」 優惠券加碼6.7%小樹點(信用卡)回饋。",
-      "本活動適用消費幣別需為日圓或消費國別為日本，且特約商店與收單機構登錄之特約商店名稱為「EDION」方符合本活動回饋資格，本活動適用商戶不包含店中櫃及線上交易。優惠通路請依刷卡簽單或CUBE App消費資訊中所示商家資訊為準，非以發票上列示之商家名稱為依據。",
-      "特約商店分期付款消費不適用CUBE信用卡權益方案之「指定消費」回饋（含提前結清），僅適用一般消費0.3%回饋；優惠券點數於每期入帳後回饋至正卡人信用卡帳戶，消費日依帳單列示日期為準。",
-      "由於本活動特約商店所在地為國外，交易須收取國外交易手續費，相關費用依信用卡約定條款第十六條國外交易結匯辦理，請參閱本行信用卡定型化契約約定。",
-      "本活動適用行動支付（如：Apple Pay、Samsung Pay、Google Pay），不適用第三方支付及綁定其他型態支付工具之交易（如：Line Pay、街口支付、全支付等）。"]},
-  daimaru:{t:"日本大丸百貨福岡天神店",rate:"8%",d:"CUBE App領券消費享最高8%小樹點(信用卡)回饋",period:"",start:null,end:null},
-  suica:{t:"Apple錢包日本指定交通卡",rate:"5%",d:"活動期間透過「Apple 錢包」加入日本指定交通卡(Suica、PASMO、ICOCA) 並以CUBE信用卡綁定儲值，最高享5%小樹點(信用卡)回饋！",
-    sub:"*本活動5%小樹點(信用卡)回饋 = 切換「秋日遊」權益享3.5%回饋 ＋ 本活動領券加碼 1.5%回饋",
-    period:"2026/10/01~2026/11/30",start:"2026-10-01",end:"2026-11-30",
-    src:"CUBE App 活動說明",
-    notes:["「領優惠券加碼1.5%回饋」：持卡人需於CUBE App領取「Apple錢包日本指定交通卡加碼1.5%」優惠券，並限以「Apple 錢包」加入交通卡(Suica、PASMO、ICOCA)並綁定CUBE信用卡儲值，最高享1.5%小樹點(信用卡)加碼回饋，1.5%加碼回饋計算將於領取日後(含當日)至活動截止日(2026/11/30)之新增消費方符合回饋計算，消費入帳日需於2026/12/15(含)前，正附卡消費合併計算，每一正卡戶回饋上限200點。",
-      "CUBE信用卡「秋日遊」權益方案適用期間：2026/10/01~2026/11/30，本活動切換「秋日遊」權益方案享刷卡金額3.5%小樹點(信用卡)回饋（含一般消費0.3%）；若切換CUBE信用卡「趣旅行」權益方案，最高享3.3%小樹點(信用卡)回饋（含一般消費0.3%），若切換CUBE信用卡其他權益方案，則享0.3%小樹點(信用卡)回饋。",
-      "本活動限以「Apple 錢包」加入指定交通卡（Suica、PASMO、ICOCA）並刷CUBE信用卡綁定儲值，不適用其他第三方支付及綁定其他型態支付工具之交易（如：Line Pay、街口支付、全支付等）。"]},
-  mitsui:{t:"日本三井指定商場",rate:"5%",d:"CUBE App領券消費享最高5%小樹點(信用卡)回饋",sub:"本活動適用商場包含全日本MITSUI OUTLET PARK + 台場DiverCity Tokyo Plaza",period:"2026/8/1~ 2026/12/31",start:"2026-08-01",end:"2026-12-31"}
-};
-function cpStatus(c){ return c.start? status(c.start,c.end) : {k:"on",txt:"期間依官網活動詳情",active:true}; }
-function cpTag(id){ const c=COUPONS[id]; if(!c) return ""; const st=cpStatus(c); if(!st.active) return ""; return `<span class="tag cp">CUBE App領券最高${c.rate}</span>`; }
 
 /* 加碼活動：type plan=需搭配方案、any=不限方案 */
 const ACTS = [
@@ -306,7 +256,7 @@ PLANS.forEach(p=>{
   p.groups.forEach(g=>{
     g.items.forEach(it=>{
       const o = typeof it==="string" ? {n:it} : it;
-      ENTRIES.push({ plan:p, group:g, name:o.n, alias:o.a||"", cp:o.cp||null, cat:g.cat,
+      ENTRIES.push({ plan:p, group:g, name:o.n, alias:o.a||"", cat:g.cat,
         hay: norm([o.n.replace(/不含[^）)]*/g,""), o.a||"", g.t].join(" ")) });
     });
   });
@@ -356,7 +306,7 @@ function eligible(p){
 }
 
 /* ===== 卡面配色（僅視覺） ===== */
-const SKIN={autumn:["#f7971e","#b3261e"],digital:["#2b5cff","#7a3cff"],dine:["#8e2de2","#d63384"],travel:["#00a99d","#1d5fd8"],
+const SKIN={digital:["#2b5cff","#7a3cff"],dine:["#8e2de2","#d63384"],travel:["#00a99d","#1d5fd8"],
   select:["#4caf50","#0b6b4f"],fpg:["#e53935","#6d0f1f"],pxpay:["#e0a800","#d9480f"],fixed:["#8e9eab","#353f4b"],bday:["#ff6a88","#b0124f"],kids:["#3cc8a8","#1a5a9c"]};
 function skin(p){ const g=SKIN[p.id]||["#666","#222"]; return `--g1:${g[0]};--g2:${g[1]}`; }
 function mdp(s){ const d=pd(s); return String(d.getMonth()+1).padStart(2,"0")+"/"+String(d.getDate()).padStart(2,"0"); }
@@ -711,7 +661,7 @@ function renderPlans(){
         const inner = (how==="text"||how==="syn") ? markText(o.n,tq).html : esc(o.n);
         const cls = how ? ` class="hit${(how==="text"||how==="syn")?"":" whole"}"` : "";
         const tip = how && how!=="text" ? ` title="${HOW_TXT[how]}"` : "";
-        return `<span${cls}${tip}>${inner}${o.cp&&cpStatus(COUPONS[o.cp]).active?`<em>領券最高${COUPONS[o.cp].rate}</em>`:""}</span>`;
+        return `<span${cls}${tip}>${inner}</span>`;
       }).join("");
       const notes = g.note ? [].concat(g.note) : [];
       return `<div class="grp"><h3><span>${gHit?markText(g.t,tq).html:esc(g.t)}</span><span class="rt">${fmt(rateOf(g.r))}%</span></h3>
@@ -760,11 +710,8 @@ function actsHTML(){
     <div class="tk-r"><h3>${esc(a.t)}</h3><p>${esc(a.d)}</p><p>${esc(a.extra)}</p>
       <div class="row"><span class="tag ${st.k==="warn"?"warn":(st.k==="on"?"":"end")}">${st.txt}</span><span class="tag">官網列於「樂饗購」方案頁面「CUBE餐飲活動」</span></div></div></div>`; };
   return `<div class="acts-title">加碼活動</div><div class="sec">CUBE餐飲活動</div>${ACTS.map(card).join("")}
-    <div class="sec">CUBE App 領券（旅日優惠口袋）</div>
-    ${Object.values(COUPONS).map(c=>{const st=cpStatus(c);return `<div class="ticket${st.active?"":" off"}"><div class="tk-l tk-cp">${esc(c.rate)}</div><div class="tk-r"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p>${c.sub?`<p>${esc(c.sub)}</p>`:""}<p>${c.period?"活動期間："+esc(c.period):"活動期間依官網活動詳情"}</p><div class="row"><span class="tag ${st.k==="warn"?"warn":(st.k==="on"?"":"end")}">${st.txt}</span><span class="tag">${esc(c.src||"官網「旅日優惠口袋」")}</span></div>${c.notes?`<details><summary>注意事項</summary>${c.notes.map(n=>`<p>${esc(n)}</p>`).join("")}</details>`:""}</div></div>`;}).join("")}
-    <p class="hint"><a href="${COUPON_URL}" target="_blank" rel="noopener">前往旅日優惠口袋</a></p>
     <p class="hint"><a href="https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202604/cube_dining" target="_blank" rel="noopener">前往活動網頁查看詳情</a></p>
-    <div class="panel"><b>CUBE App 領取優惠券</b><p class="hint m0">${esc(noteText("coupon"))}</p></div>`;
+`;
 }
 
 /* ===== 試算頁 ===== */
@@ -789,7 +736,6 @@ function renderCalcBody(){
     if(on){
       if(p.id==="travel"){ const r=entryRow("travel","指定海外消費"); if(r) c.push({r,rate:r.rate,tag:"外幣交易：限海外實體消費"}); }
       if(p.id==="fixed"){ const r=entryRow("fixed","指定海外消費"); if(r) c.push({r,rate:r.rate,tag:"外幣交易：限海外實體消費"}); }
-      if(p.id==="autumn" && state.cur==="JPY"){ const r=entryRow("autumn","日本必逛＋遊日必備之指定消費"); if(r) c.push({r,rate:r.rate,tag:"限日本實體消費"}); }
     }
     c.sort((x,y)=>y.rate-x.rate);
     const b=c[0] || (p.id==="fixed" ? {base:true,rate:1.2,sub:"一般消費(不含保費) 1.2%；官網注意事項第"+noteNo("base")+"條排除者不列入"} : {base:true,rate:0.3,sub:"非指定通路，以一般消費 0.3% 計算"});
@@ -809,7 +755,6 @@ function renderCalcBody(){
     if(i===0&&n) tags.push(`<span class="tag ok">最佳</span>`);
     if(state.todayPlan===p.id) tags.push(`<span class="tag">今日主卡</span>`);
     if(b.tag) tags.push(`<span class="tag warn">${esc(b.tag)}</span>`);
-    if(!b.base && b.r.cp) tags.push(cpTag(b.r.cp));
     if(reqLabel(p)) tags.push(`<span class="tag need">${esc(reqLabel(p))}</span>`);
     const sub=b.base?esc(b.sub):esc(b.r.name)+"・"+esc(b.r.group.t);
     h+=`<div class="panel c-row${i===0&&n?" vitrine":""}" style="${skin(p)}"><div class="c-head"><span class="mini" style="${skin(p)}"></span><div class="c-main"><b>${esc(p.name)}</b><div class="rp-sub">${sub}</div>${tags.length?`<div class="c-tags">${tags.join("")}</div>`:""}</div><span class="rate-pill">${fmt(b.rate)}<small>%</small></span></div>`;
@@ -819,8 +764,8 @@ function renderCalcBody(){
       h+=`</dl>`;
     }
     if(i===0 && tq.length && !b.base){
-      const pay=payFor(b.r), cps=[...new Set(x.c.map(o=>o.r.cp).filter(Boolean))].filter(id=>cpStatus(COUPONS[id]).active);
-      if(pay||cps.length) h+=`<details class="why"><summary>結帳付款方式${cps.length?"與領券":""}</summary>${pay?`<div class="pay-h">結帳可用付款方式</div><div class="pay">${pay.chips.map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="pay-src">依據：${esc(pay.src)}</div>`:""}${cps.map(id=>{const cp=COUPONS[id];return `<div class="cp-note"><b>另有 CUBE App 領券</b>${esc(cp.t)}：${esc(cp.d)}${cp.period?`<small>活動期間：${esc(cp.period)}</small>`:`<small>活動期間依官網活動詳情</small>`}</div>`;}).join("")}</details>`;
+      const pay=payFor(b.r);
+      if(pay) h+=`<details class="why"><summary>結帳付款方式</summary><div class="pay-h">結帳可用付款方式</div><div class="pay">${pay.chips.map(c=>`<span>${esc(c)}</span>`).join("")}</div><div class="pay-src">依據：${esc(pay.src)}</div></details>`;
       h+=whyHTML(b.r);
     }
     h+=`</div>`;
