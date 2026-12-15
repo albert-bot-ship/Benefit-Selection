@@ -295,12 +295,24 @@ function noteNo(k){ const i=noteIdx(k); return i<0?"?":i+1; }
 function noteText(k){ const i=noteIdx(k); return i<0?"":GLOBAL_NOTES.at(i); }
 
 /* 加碼活動：type plan=需搭配方案、any=不限方案 */
-const ACTS = [
+const ACTS_2026 = [
   {t:"每週四外出用餐", rate:"5%", start:"2026-06-01", end:"2026-12-31",
    d:"每週四外出用餐單筆滿NT$2,000可獲加碼優惠券5%小樹點(信用卡)", extra:"活動期間：2026/6/1~2026/12/31"},
   {t:"CUBE美食家", rate:"10%", start:"2026-06-01", end:"2026-12-31",
    d:"CUBE美食家單月餐廳消費滿NT$20,000可獲指定餐廳優惠券10%小樹點(信用卡)", extra:"活動期間：2026/6/1~2026/12/31　CUBE美食家消費累積期間：2026/5/1~2026/11/30"}
 ];
+/* 2027 年：官網「樂饗購」方案頁面「Lv2、Lv3專屬！CUBE美食家活動」 */
+const ACTS_2027 = [
+  {t:"月月美食家", rate:"5%", start:"2027-01-01", end:"2027-12-31",
+   d:"月月美食家：單月國內餐廳消費滿NT$10,000可獲國內餐廳優惠券5%小樹點(信用卡)及專屬體驗兌換權利", extra:"活動期間：2027/1/1~2027/12/31"},
+  {t:"大美食家", rate:"1,000點", start:"2027-01-01", end:"2027-12-31",
+   d:"大美食家：累積達成3次月月美食家任務，再享指定20家餐廳單筆滿NT$5,000回饋1,000點小樹點(信用卡)", extra:"活動期間：2027/1/1~2027/12/31"}
+];
+const ACTS = DATA_YEAR===2027 ? ACTS_2027 : ACTS_2026;
+const ACTS_SEC = DATA_YEAR===2027 ? "Lv2、Lv3專屬！CUBE美食家活動" : "CUBE餐飲活動";
+const ACTS_URL = DATA_YEAR===2027
+  ? "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202612/cubedining_2027"
+  : "https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202604/cube_dining";
 
 /* 同義詞：任一詞命中即擴充整組 */
 const SYN = [
@@ -806,11 +818,11 @@ function openPlanCard(id){
 /* ===== 加碼活動 ===== */
 function actsHTML(){
   const card=a=>{ const st=status(a.start,a.end); return `<div class="ticket${st.active?"":" off"}">
-    <div class="tk-l">${esc(a.rate)}</div>
+    <div class="tk-l"${a.rate.length>4?' style="font-size:1.25rem"':""}>${esc(a.rate)}</div>
     <div class="tk-r"><h3>${esc(a.t)}</h3><p>${esc(a.d)}</p><p>${esc(a.extra)}</p>
-      <div class="row"><span class="tag ${st.k==="warn"?"warn":(st.k==="on"?"":"end")}">${st.txt}</span><span class="tag">官網列於「樂饗購」方案頁面「CUBE餐飲活動」</span></div></div></div>`; };
-  return `<div class="acts-title">加碼活動</div><div class="sec">CUBE餐飲活動</div>${ACTS.map(card).join("")}
-    <p class="hint"><a href="https://www.cathay-cube.com.tw/content/cub-aem-cs/zh-tw/cathaybk/personal/event/overview/credit-card/dining/202604/cube_dining" target="_blank" rel="noopener">前往活動網頁查看詳情</a></p>
+      <div class="row"><span class="tag ${st.k==="warn"?"warn":(st.k==="on"?"":"end")}">${st.txt}</span><span class="tag">官網列於「樂饗購」方案頁面「${esc(ACTS_SEC)}」</span></div></div></div>`; };
+  return `<div class="acts-title">加碼活動</div><div class="sec">${esc(ACTS_SEC)}</div>${ACTS.map(card).join("")}
+    <p class="hint"><a href="${ACTS_URL}" target="_blank" rel="noopener">前往活動網頁查看詳情</a></p>
 `;
 }
 
